@@ -1,2 +1,2 @@
-# SPRINT03_S3.01_BigQuery_i_SQL_al_Nuvol
-Introduction to Google BigQuery and working with external and native tables in the cloud.
+# E-commerce ELT Pipeline & Medallion Data Warehouse (SPRINT03_S3.01_BigQuery_i_SQL_al_Nuvol)
+Project using Google BigQuery and working with external and native tables in the cloud. Build an ELT pipeline and data model with the Medallion Architecture (3 layers; raw data ingestion: Bronze, cleaned and structured tables: Silver, analitics views: Gold) for datasets on sales, products and clients for an e-commerce company.
